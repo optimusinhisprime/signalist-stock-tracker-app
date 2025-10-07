@@ -3,7 +3,6 @@
 import { NAV_ITEMS } from "@/lib/constants";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import path from "path";
 import React from "react";
 
 const NavItems = () => {
